@@ -2,8 +2,8 @@
 
 services:
   taskmanager:
-    image: dariarud/taskmanager:latest  # Имя твоего образа на Docker Hub
-    # build: .  <-- Эту строку можно удалить или закомментировать, так как мы будем скачивать образ из Hub
+    image: dariarud/taskmanager:latest  
+    # build: .  
     ports:
       - "8084:8080"  # Внешний порт 8084 (вариант 84) -> Внутренний порт 8080
     container_name: taskmanager-app
